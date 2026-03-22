@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Corvegent</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="label" id="label">Press START</div>
+        <div class="corner-text top-left" id="top-left-text">Try mo to sa Desktop View</div>
+        <div class="corner-text top-right" id="top-right-text">Continental-continental convergence<br></br>is a tectonic plate boundary type <br></br>where two continental plates collide,<br></br>leading to intense deformation, crustal thickening,<br></br>and massive mountain building</div>
+
+        <div class="controls">  
+            <button onclick="start()">START</button>
+            <button onclick="reset()">RESET</button>
+        </div>
+
+       
+        <div class="plate left" id="left">
+            <div class="plate-layer layer1"></div>
+            <div class="plate-layer layer2"></div>
+            <div class="plate-layer layer3"></div>
+            <img src="left.jpg" alt="Left Plate" class="plate-img" width="100px" height="100px">
+        </div>
+
+        <div class="plate right" id="right">
+            <div class="plate-layer layer1"></div>
+            <div class="plate-layer layer2"></div>
+            <div class="plate-layer layer3"></div>
+            <img src="right.webp" alt="Right Plate" class="plate-img" width="100px" height="100px">
+        </div>
+
+        <div class="mountain" id="mountain"></div>
+
+        <div class="ground"></div>
+        <script src="script.js"></script>
+    </body>
+</html>
